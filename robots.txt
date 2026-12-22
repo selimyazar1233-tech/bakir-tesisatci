@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://istanbul.bakir-tesisatci.workers.dev/sitemap.xml
