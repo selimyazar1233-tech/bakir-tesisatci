@@ -24,7 +24,7 @@ section[id]{scroll-margin-top:4.8rem}
 .site-header{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--paper);border-bottom:1px solid var(--line-dark)}
 .bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem 1rem;padding-top:.75rem;padding-bottom:.75rem;max-width:880px;margin:0 auto;padding-left:1.25rem;padding-right:1.25rem}
 .logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:750;font-size:1.1rem;letter-spacing:-.01em;line-height:1}
-.logo svg{width:28px;height:28px;flex:none}
+.logo svg{width:30px;height:30px;flex:none}
 .logo span{color:var(--copper-light);font-weight:500}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.9rem;padding:.65rem 1.3rem;border-radius:6px;border:2px solid var(--copper);background:var(--copper);color:var(--ink);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
